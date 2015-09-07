@@ -1,3 +1,2 @@
-Welcome to the Lynis wiki!
 
-Want to help make Lynis better? Here is a Developers Guide
+Want to help make Lynis better? There is a developer guide!
