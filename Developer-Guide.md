@@ -23,3 +23,24 @@ Like any programming language, there are different ways to keep a project struct
 
 * Identitation is done with 4 spaces (no tabs)
 * Variables are capitalized, optional with an underscore to "split" words
+
+
+# Contribute
+
+##  Preparing
+
+If you use Git already, simply clone the project to your local system. Otherwise work with a local copy. At the GitHub page you can download the master.zip file, containing the latest master release.
+
+##  Making changes
+
+Next step is making your local changes and test them.
+
+**Tip:** To simplify testing, you don't have Lynis to perform all tests. Use --tests-category or --tests to specifically decide what tests to run.
+
+##  Testing your changes
+
+To improve the quality of your changes, tests should limit the amount of screen output. Important details should be logged to the log file, using the `logtext` function.
+
+##  Send in your changes
+
+Last step is creating a pull request. Provide a clear description on what the pull request is about (and why). If you have multiple changes to different tests, split them into multiple pull requests. This way it is easier to check and implement them in the master branch.
