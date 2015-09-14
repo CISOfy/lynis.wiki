@@ -1,2 +1,2 @@
 
-Want to help make Lynis better? There is a developer guide!
+Want to help make Lynis better? At the right there is a developer guide.
