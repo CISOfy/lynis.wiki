@@ -21,21 +21,24 @@ Supporting documents and scripts are stored here.
 
 Like any programming language, there are different ways to keep a project structured. It ranges from variable names, up to spacing. So we provide some guidelines to keep the structure and flexible enough for further expansion.
 
-* Identitation is done with 4 spaces (no tabs)
+* Indentation is done with 4 spaces (no tabs)
 * Variables are capitalized, optional with an underscore to "split" words
 
 
 # Contribute
 
-##  Preparing
+First step to contributing via GitHub, is by forking the project. This creates a local version for you to experiment.
 
-If you use Git already, simply clone the project to your local system. Otherwise work with a local copy. At the GitHub page you can download the master.zip file, containing the latest master release.
+* Fork it ( https://github.com/CISOfy/lynis/fork )
+* Create your feature branch (git checkout -b adding-my-new-feature)
 
 ##  Making changes
 
 Next step is making your local changes and test them.
 
 **Tip:** To simplify testing, you don't have Lynis to perform all tests. Use --tests-category or --tests to specifically decide what tests to run.
+
+After you are done, commit the changes: (git commit -am 'Adding some feature or improvement')
 
 ##  Testing
 
@@ -44,3 +47,6 @@ To improve the quality of your changes, tests should limit the amount of screen 
 ##  Send in your changes
 
 Last step is creating a pull request. Provide a clear description on what the pull request is about (and why). If you have multiple changes to different tests, split them into multiple pull requests. This way it is easier to check and implement them in the master branch.
+
+* Push to the branch (git push origin adding-my-new-feature)
+* Create a new Pull Request
