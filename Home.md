@@ -14,12 +14,12 @@ Lynis benefits from new tests, but especially from testing. Joining the communit
 Here is our public list of open items for Lynis. Anything you can test?
 
 ### Simply needs testing
-* Fedora: test if DNF is correctly working for you - [https://github.com/CISOfy/lynis/issues/111](Issue 111)
+* Fedora: test if DNF is correctly working for you - [Issue 111](https://github.com/CISOfy/lynis/issues/111)
 * Debian 8: run and see if it correctly works
 * OpenWRT: does everything work correctly?
 
 ### Quick wins
-* Any item with the _up-for-grabs_ tag in the [https://github.com/CISOfy/lynis/issues](Issues tracker)
+* Any item with the _up-for-grabs_ tag in the [Issues tracker](https://github.com/CISOfy/lynis/issues)
 
 ### For the contributors with a little bit more time
 * Additional Docker tests
