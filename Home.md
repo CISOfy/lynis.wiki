@@ -1,10 +1,17 @@
 # Lynis Community
 
-Want to help make Lynis better? At the right side there is a developer guide.
+Many years of feedback and suggestions made Lynis the powerful tool it is today. Want to help make Lynis even better? At the right side there is a developer guide to get you started.
 
-Lynis benefits from new tests, but especially from testing. Joining the community is easy: just run the tool and carefully look through /var/log/lynis.log. Anything it missed, or which can be improved? Fork and create a pull request.
+## The Benefits for You
+* Get better insights in technical auditing
+* Show it on your resume as a volunteering activity
+* Add Lynis on your LinkedIn profile, it is well-known and might get you new opportunities
+
+## How to Help
+Lynis benefits from new tests, but especially from testing. Joining the community is easy: just run the tool and carefully look through /var/log/lynis.log. Anything it missed or which can be improved? Fork and create a pull request.
 
 ## To Do List
+Here is our public list of open items for Lynis. Anything you can test?
 
 ### Simply needs testing
 * Fedora: test if DNF is correctly working for you - [https://github.com/CISOfy/lynis/issues/111](Issue 111)
