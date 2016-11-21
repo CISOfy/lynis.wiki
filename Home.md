@@ -10,6 +10,8 @@ Many years of feedback and suggestions made Lynis the powerful tool it is today.
 ## How to Help
 Lynis benefits from new tests, but especially from testing. Joining the community is easy: just run the tool and carefully look through /var/log/lynis.log. Anything it missed or which can be improved? [Fork](https://help.github.com/articles/fork-a-repo/) and create a pull request.
 
+Become a translator for the project: https://github.com/CISOfy/lynis/wiki/Creating-a-Lynis-translation
+
 ## To Do List
 Here is our public list of open items for Lynis. Anything you can test?
 
