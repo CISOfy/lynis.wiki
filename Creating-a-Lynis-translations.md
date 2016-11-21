@@ -5,6 +5,7 @@ Translating Lynis is a matter of creating a new language file and translate comm
 
 ## Your current language
 Detect which language and locale you are using:
+
 `echo $LANG`
 
 `echo $LANGUAGE`
